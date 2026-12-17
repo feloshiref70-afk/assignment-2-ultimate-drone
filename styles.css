@@ -1,0 +1,195 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial,sans-serif;
+}
+body{
+    background-color:black;
+    color: white;
+    line-height: 1.6;
+}
+header{
+    background-color: darkslategray;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid gray;
+}
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+.logo span{
+    color: dodgerblue;
+}
+nav a{
+    color: lightgrey;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+nav a:hover{
+    color: white;
+}
+.btn{
+    background-color: dodgerblue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-block; 
+}
+.btn:hover{
+    background-color: royalblue;
+}
+.btn-outline{
+    background-color: transparent;
+    border: 1px solid silver;
+}
+.hero{
+    text-align: center;
+    padding: 70px 20px;
+}
+.badge{
+    display: inline-block;
+    background-color: navy;
+    color: cornflowerblue;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+.hero h1{
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.hero p{
+    color: silver;
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+.hero-actions{
+    margin-bottom: 35px;
+}
+.hero-actions.btn{
+    margin: 5px;
+}
+.drone-showcase img{
+    width: 100%;
+max-height: 320px;
+object-fit: contain;
+}
+.section-title{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.section-title h2{
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+.section-title p {
+    color: silver;
+}
+.specs-grid{
+    grid-template-columns: repeat(2,1fr);
+    gap:20px;
+}
+.spec-card{
+    background-color: darkslategray;
+    border:1px solid gray;
+    padding: 22px;
+    border-radius: 10px;
+}
+spec-value{
+    font-size: 26px;
+    font-weight: bold;
+    color: dodgerblue;
+    margin-bottom: 6px;
+}
+spec-label{
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+.spec-desc{
+    color: silver;
+    font-size: 14px;
+}
+.pricing-grid{
+    display: grid{
+    grid-template-coloumns:repeat(3,1fr)
+    gap:20pX
+}
+.price-card{
+
+    background-color: darkslategray;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 25px;
+}
+.price-card.featured{
+    border-color: dodgerblue;
+}
+.price{
+    font-size: 30px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+.features-list{
+    list-style: none;
+    margin: 15px 0 25px;
+    color: silver;
+}
+.features-list li{
+    margin-bottom: 8px;
+}
+footer{
+    background-color: darkslategray;
+    border-top: 1px solid gray;
+    text-align: center;
+    padding: 25px;
+    color: silver;
+    font-size: 14px;
+}
+.modal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+}
+.modal.active{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.modal-box{
+    background-color: darkslategray;
+    border: 1px solid gray;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 380px;
+    width: 90%;
+    text-align: center;
+}
+.modal-box h3{
+    margin-bottom: 10px;
+}
+.modal-box p{
+    color: silver;
+    margin-bottom: 20px;
+}
+nav{
+    display: none;
+}
+.specs-grid,
+.pricing-grid{
+    grid-template-columns: 1fr;
+}

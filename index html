@@ -1,0 +1,127 @@
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial scale=1.0" <title>DJI mavic 4-redefine aerial cinema
+    </title>
+    <link rel="stylesheet" href="c:\Users\HP\OneDrive\سطح المكتب\ass1\index html\.vscode\styles.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">DJI<span>mavic 4</span></div>
+        <nav>
+            <a href="overview">overwiew</a>
+            <a href="#specs">specs</a>
+            <a href="#packages">packages</a>
+        </nav>
+        <a href="packages" class="btn">order now</a>
+    </header>
+    <main>
+        <section class="hero" id="overview">
+            <div class="badge">new realease.2026 EDITION</div>
+            <h1>vision beyond limits.</h1>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <div class="hero actions">
+                <a href="#packages" class="btn">buy mavic 4</a>
+                <a href="#specs" class="btn btn-outline" explore specs></a>
+            </div>
+            <div class="drone-showcase</div>
+                <img src=c:\Users\HP\Downloads\hero-img-CYauTLx2.png
+             </div>
+    </section>
+    <section class=" section" id="specs">
+                <div class="section-title">
+                    <h2>Flagship Performance</h2>
+                    <p>Every component built for professional aerial cinematography.</p>
+                </div>
+                <div class="specs-grid">
+                    <article class="spec-card">
+                        <div class="spec-value">6K / 60fps</div>
+                        <div class="spec-label">Hasselblad CMOS</div>
+                        <p class="spec-desc">4/3-inch sensor delivering 12.8 stops of dynamic range and natural color
+                            science.</p>
+                    </article>
+                    <article class="spec-card">
+                        <div class="spec-value">46 Min</div>
+                        <div class="spec-label">Max Flight Time</div>
+                        <p class="spec-desc">Extended aerodynamic efficiency lets you scout, compose, and shoot on a
+                            single battery.</p>
+                    </article>
+                    <article class="spec-card">
+                        <div class="spec-value">20 km</div>
+                        <div class="spec-label">O4+ Transmission</div>
+                        <p class="spec-desc">Ultra-low latency 1080p/60fps live feed with anti-interference signal
+                            stability.</p>
+                    </article>
+                    <article class="spec-card">
+                        <div class="spec-value">360</div>
+                        <div class="spec-label" lidar + vision</div>
+                            <p class="spec-desc">0mnidirectional obstacle avoidance even in low light urban or forest
+                                enviroments</p>
+                    </article>
+                </div>
+        </section>
+
+        <section class="section" id="packages">
+            <div class="section-title">
+                <h2>Choose Your Combo</h2>
+                <p>Select the bundle tailored to your production workflow.</p>
+            </div>
+            <div class="pricing-grid">
+                <article class="price-card">
+                    <div>
+                        <h3>DJI mavic 4 standard</h3>
+                        <div class="price">2,199</div>
+                        <ul class="features-list">
+                            <li>dji mavic 4 aircraft</li>
+                            <li>dji rc 2 smart controller</li>
+                            <li>spare low-noise propellers</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="btn" data-packages="dji mavic 4 standard(2,199)">select
+                        package</button>
+                </article>
+                <article class="price-card featured">
+            </div>
+            <h3>fly more combo</h3>
+            <div class="price">2,899</div>
+            <ul class="features-list">
+                <li>everything in standard</li>
+                <li>3x intelligence flight</li>
+                <li>100w charging hub</li>
+                <li>nd filter set (nd8/16/32/64)</li>
+                <li>convertible shoulder bag</li>
+            </ul>
+            </div>
+            <buttontype="button" class="btn" data-packages="dji mavic 4 fly more combo (2,899)" select package</button>
+                <article class="price-card" <div>
+                    <h3>cine premium combo</h3>
+                    <div class="price">3,999</div>
+                    <ul class="features-list"></ul>
+                    <li>apple prores 422 hq support</li>
+                    <li>built in 1tb high-speed ssd</li>
+                    <li>dji rc pro high-bright display</li>
+                    <li>3x batteries+charginghub</li>
+                    </ul>
+                    </div>
+                    <button type="button"class="btn"data-packages="dji mavic 4 cine premium combo (3,999)">select package</button>
+                </article>
+                </div>
+                </section>
+                 </main>
+
+  <footer>
+    <p>© 2026 DJI Mavic 4 Showcase — Assignment Project</p>
+  </footer>
+
+  <div class="modal" id="orderModal" aria-hidden="true">
+    <div class="modal-box">
+      <h3>Package Selected</h3>
+      <p id="modalText">You selected the DJI Mavic 4.</p>
+      <button type="button" class="btn" id="closeModalBtn">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
